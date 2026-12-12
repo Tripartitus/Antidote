@@ -179,18 +179,6 @@ between launches.
 
 ---
 
-## Support the project
-
-Antidote is free and will stay free. If it's been useful and you'd like to
-support development:
-
-- 🪙 **Crypto** — [nowpayments.io/donation/Tripartitus](https://nowpayments.io/donation/Tripartitus)
-- ☕ **Cash** — [buymeacoffee.com/tripartitus](https://buymeacoffee.com/tripartitus)
-
-Entirely voluntary — the software never changes based on whether you donate.
-
----
-
 ## Find the developer
 
 | | |
