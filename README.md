@@ -10,7 +10,7 @@
 [![Android](https://img.shields.io/badge/Android-v0.6-green?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
 [![License](https://img.shields.io/badge/license-free%20to%20use-lightgrey?style=flat-square)](https://github.com/Tripartitus/Antidote)
 
-*by [Cabelotus](https://github.com/Tripartitus) — [Twitch](https://www.twitch.tv/tripartitusgaming) · [YouTube](https://www.youtube.com/@TripartitusGaming) · [GitHub](https://github.com/Tripartitus)*
+*by [Cabelotus](https://github.com/Tripartitus) — [GitHub](https://github.com/Tripartitus)*
 
 </div>
 
@@ -195,8 +195,6 @@ Entirely voluntary — the software never changes based on whether you donate.
 
 | | |
 |---|---|
-| 🎮 Twitch | [twitch.tv/tripartitusgaming](https://www.twitch.tv/tripartitusgaming) |
-| 📺 YouTube | [youtube.com/@TripartitusGaming](https://www.youtube.com/@TripartitusGaming) |
 | 🐙 GitHub | [github.com/Tripartitus](https://github.com/Tripartitus) |
 
 ---
