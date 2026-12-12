@@ -10,7 +10,7 @@
 [![Android](https://img.shields.io/badge/Android-v0.6-green?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
 [![License](https://img.shields.io/badge/license-free%20to%20use-lightgrey?style=flat-square)](https://github.com/Tripartitus/Antidote)
 
-*by [Tripartitus](https://github.com/Tripartitus) — [Twitch](https://www.twitch.tv/tripartitusgaming) · [YouTube](https://www.youtube.com/@TripartitusGaming) · [GitHub](https://github.com/Tripartitus)*
+*by [Cabelotus](https://github.com/Tripartitus) — [Twitch](https://www.twitch.tv/tripartitusgaming) · [YouTube](https://www.youtube.com/@TripartitusGaming) · [GitHub](https://github.com/Tripartitus)*
 
 </div>
 
@@ -31,7 +31,7 @@ gating.**
 Antidote now runs on **three platforms**, each built natively for its system
 and sharing the same design DNA: a phase/step model, Safe/Moderate/Aggressive
 risk levels, a dry-run preview, presets, per-phase explanations, a live log, and
-the full Tripartitus theming.
+the full Cabelotus theming.
 
 ---
 
