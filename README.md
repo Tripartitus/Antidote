@@ -5,8 +5,8 @@
 
 **Free to use. Built for everyone.**
 
-[![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-v2.5-blue?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
-[![Linux](https://img.shields.io/badge/Linux%20(Flatpak)-v0.4.8-orange?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
+[![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-v2.6-blue?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
+[![Linux](https://img.shields.io/badge/Linux-v0.5-orange?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
 [![Android](https://img.shields.io/badge/Android-v0.6-green?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
 [![License](https://img.shields.io/badge/license-free%20to%20use-lightgrey?style=flat-square)](https://github.com/Tripartitus/Antidote)
 
@@ -39,8 +39,8 @@ the full Cabelotus theming.
 
 | Platform | Edition | Built with | Status |
 |---|---|---|---|
-| 🪟 **Windows 10 / 11** | Antidote | C# / .NET 9, WinForms | Mature — the original |
-| 🐧 **Linux (Ubuntu/Debian)** | Antidote for Linux | Python + GTK4 / libadwaita, Flatpak | Active — v0.2 |
+| 🪟 **Windows 10 / 11** | Antidote | C# / .NET 9, WinForms | Mature — the original, v2.6 |
+| 🐧 **Linux** | Antidote for Linux | native Linux app | Active — v0.5 |
 | 🤖 **Android** | Antidote for Android | Kotlin + Jetpack Compose | Active — v0.6 |
 
 All three share the same look and the same core idea. What each can *do*
@@ -49,7 +49,7 @@ its own UI about where the limits are.
 
 ---
 
-# 🪟 Windows edition
+# 🪟 Windows edition (v2.6)
 
 The original and most complete edition. A Windows optimization tool built as a
 modern themed desktop app.
@@ -76,51 +76,44 @@ a GitHub auto-updater.
 **Requirements:** Windows 10 (1903+) or 11, x64, administrator, .NET 9
 (included). See the Windows release notes for the full phase list.
 
+**Download:** `Antidote-v2.6-Installer.exe` from the
+[v2.6 release](https://github.com/Tripartitus/Antidote/releases/tag/v2.6).
+
 ---
 
-# 🐧 Linux edition (v0.2)
+# 🐧 Linux edition (v0.5)
 
-A native port for Ubuntu and Debian-based systems, written in Python with
-GTK4 / libadwaita and shipped as a single **`.flatpak`**. Every Windows
+A native port for Linux systems, shipped from its own release. Every Windows
 operation is mapped to its real Linux equivalent — nothing is faked.
 
 **Five tabs:**
 
-- **Maintenance** — restore point (Timeshift + package manifest), dpkg/apt
-  repair, deep cleanup (caches, `/tmp`, journal, apt, trash), `apt full-upgrade`
-  + `flatpak` + `snap` + `fwupd` updates, `fstrim`, power profile, BBR network
-  tweaks, debloat (disable apport/whoopsie/popcon/ubuntu-report), `/etc/hosts`
-  tracker blocklist, GNOME privacy settings, dependency install, and an app
-  catalog (apt + Flatpak).
+- **Maintenance** — restore point (Timeshift + package manifest), package
+  repair, deep cleanup (caches, `/tmp`, journal, package and trash data), system
+  updates, TRIM, power profile, network tweaks, debloat, a tracker blocklist,
+  desktop privacy settings, dependency install, and an app catalog.
 - **Network** — a graphical device viewer with per-device icons (phone,
   computer, router, TV, printer, console, IoT) and an honest **internet-block**
   action (real FORWARD-drop if this machine is the gateway, otherwise router
   guidance).
-- **Security** — install a firewall (UFW + gufw), install anti-malware (ClamAV +
-  ClamTk + rkhunter), and run home / full / rootkit scans.
-- **Drivers** — real firmware/BIOS updates via `fwupd`, GPU driver install via
-  `ubuntu-drivers`, and a read-only hardware inventory (GPU, chipset, USB, CPU,
-  memory, firmware). No fake "chipset driver downloader" — those live in the
-  kernel.
+- **Security** — install a firewall, install anti-malware, and run home / full /
+  rootkit scans.
+- **Drivers** — real firmware/BIOS updates, GPU driver install, and a read-only
+  hardware inventory (GPU, chipset, USB, CPU, memory, firmware). No fake
+  "chipset driver downloader" — those live in the kernel.
 - **Tools** — three Linux-only abilities: a **security** audit (open ports,
   failed logins, SUID binaries), **privacy** hardening (MAC randomization,
   secure free-space wipe), and a **forensics** timeline (login/USB/boot
   history).
 
 Plus full 8-accent light/dark theming, persisted settings, the banner, the
-About-the-developer page, and a GitHub updater that scans all releases for the
-newest `.flatpak`.
+About-the-developer page, and a GitHub updater that scans the releases for the
+newest Linux build.
 
-**Install:**
-
-```bash
-flatpak install --user antidote-v0.2.0.flatpak
-flatpak run com.tripartitus.Antidote
-```
-
-**Build from source:** install `flatpak` + `flatpak-builder`, add Flathub, then
-run `packaging/build-flatpak.sh` (or follow the README). Needs the GNOME runtime
-matching your system (47 / 48 / 50).
+**Download:** `Antidote-v0.5.0-x86_64.run` from the
+[linux-v0.5 release](https://github.com/Tripartitus/Antidote/releases/tag/linux-v0.5).
+Make it executable and run it. The older AppImage, `Antidote-v0.4.8-x86_64.AppImage`,
+is still on its own release.
 
 ---
 
