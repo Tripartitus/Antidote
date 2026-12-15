@@ -177,6 +177,7 @@ between launches.
 | | |
 |---|---|
 | 🐙 GitHub | [github.com/Tripartitus](https://github.com/Tripartitus) |
+| ☕ Buy Me a Coffee | [buymeacoffee.com/cabelotus](https://buymeacoffee.com/cabelotus) |
 
 ---
 
