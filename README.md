@@ -5,12 +5,12 @@
 
 **Free to use. Built for everyone.**
 
-[![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-v2.6-blue?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
-[![Linux](https://img.shields.io/badge/Linux-v0.5-orange?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
-[![Android](https://img.shields.io/badge/Android-v0.6-green?style=flat-square)](https://github.com/Tripartitus/Antidote/releases)
-[![License](https://img.shields.io/badge/license-free%20to%20use-lightgrey?style=flat-square)](https://github.com/Tripartitus/Antidote)
+[![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-v2.6-blue?style=flat-square)](https://github.com/cabelotus/Antidote/releases)
+[![Linux](https://img.shields.io/badge/Linux-v0.5-orange?style=flat-square)](https://github.com/cabelotus/Antidote/releases)
+[![Android](https://img.shields.io/badge/Android-v0.6-green?style=flat-square)](https://github.com/cabelotus/Antidote/releases)
+[![License](https://img.shields.io/badge/license-free%20to%20use-lightgrey?style=flat-square)](https://github.com/cabelotus/Antidote)
 
-*by [Cabelotus](https://github.com/Tripartitus) — [GitHub](https://github.com/Tripartitus)*
+*by [Cabelotus](https://github.com/cabelotus) — [GitHub](https://github.com/cabelotus)*
 
 </div>
 
@@ -77,7 +77,7 @@ a GitHub auto-updater.
 (included). See the Windows release notes for the full phase list.
 
 **Download:** `Antidote-v2.6-Installer.exe` from the
-[v2.6 release](https://github.com/Tripartitus/Antidote/releases/tag/v2.6).
+[v2.6 release](https://github.com/cabelotus/Antidote/releases/tag/v2.6).
 
 ---
 
@@ -111,7 +111,7 @@ About-the-developer page, and a GitHub updater that scans the releases for the
 newest Linux build.
 
 **Download:** `Antidote-v0.5.0-x86_64.run` from the
-[linux-v0.5 release](https://github.com/Tripartitus/Antidote/releases/tag/linux-v0.5).
+[linux-v0.5 release](https://github.com/cabelotus/Antidote/releases/tag/linux-v0.5).
 Make it executable and run it. The older AppImage, `Antidote-v0.4.8-x86_64.AppImage`,
 is still on its own release.
 
@@ -176,7 +176,7 @@ between launches.
 
 | | |
 |---|---|
-| 🐙 GitHub | [github.com/Tripartitus](https://github.com/Tripartitus) |
+| 🐙 GitHub | [github.com/cabelotus](https://github.com/cabelotus) |
 | ☕ Buy Me a Coffee | [buymeacoffee.com/cabelotus](https://buymeacoffee.com/cabelotus) |
 
 ---
